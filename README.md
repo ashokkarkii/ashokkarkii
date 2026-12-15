@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Ashok karki</h1>
-<h3 align="center">A Passionate Learner|Software engineering student</h3>
+<h3 align="center">A Passionate Learner|Software engineer</h3>
 
 <img align="right" alt="Coding" width="150" src="https://i.pinimg.com/originals/f8/41/ac/f841ac2befaedda240c55a06b23b33ec.gif">
 
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ashokkarkii" alt="ashokkarkii" /></a> </p>
 
-- 🌱 I’m currently learning **Html|css|js**
+- 🌱 I’m currently learning **python with django**
 
-- 💬 Ask me about **Html|css|js**
+- 💬 Ask me about **Html|css|js|python**
 
 - 📫 How to reach me **ashokkarkeee@gmail.com**
 
